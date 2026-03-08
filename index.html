@@ -898,7 +898,10 @@
                     projectCard.className = 'project-card';
                     
                     projectCard.innerHTML = `
-                        <img src="${project.thumbnail}" alt="${project.title}" class="project-image">
+                        ${project.thumbnail 
+                            ? `<img src="${project.thumbnail}" alt="${project.title}" class="project-image">`
+                            : `<div class="project-image project-image-placeholder" style="background: linear-gradient(135deg, #1a2a1a 0%, #2d4a2d 50%, #1a3a1a 100%); display:flex; align-items:center; justify-content:center; font-size:3rem;">🌿</div>`
+                        }
                         <div class="project-content">
                             <div class="project-category">${project.category}</div>
                             <h3>${project.title}</h3>

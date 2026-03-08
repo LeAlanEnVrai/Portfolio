@@ -89,6 +89,7 @@
         "Intégration harmonieuse dans le paysage patrimonial"
       ],
       "images": [
+        "IMG_3795.jpeg",
         "IMG_3797.jpeg",
         "IMG_3800.jpeg"
       ],
@@ -102,7 +103,7 @@
       "title": "Road For Green — Stratégie Marketing & Communication",
       "slug": "road-for-green",
       "category": "Stratégie Marketing & Communication Digitale",
-      "thumbnail": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop",
+      "thumbnail": null,
       "description": "Étude marketing complète et plan de communication pour Road For Green, micro-entreprise spécialisée dans la conversion de véhicules au bioéthanol (E85) et la rénovation écologique automobile. Le projet couvrait l'analyse de marché, l'audit SWOT/PESTEL, la création d'identité visuelle (3 propositions de chartes graphiques), la stratégie réseaux sociaux, la conception d'un site web (mockups Figma) et la production de deux vidéos promotionnelles.",
       "shortDescription": "Stratégie marketing 360° pour une micro-entreprise de conversion automobile écoresponsable : analyse de marché, identité visuelle, RS, site web et production vidéo.",
       "technologies": [
@@ -127,9 +128,9 @@
           "icon": null
         }
       ],
-      "date": "2024-10",
+      "date": "2025-01",
       "client": "Road For Green (Ian Scherrer)",
-      "duration": "7 mois",
+      "duration": "3 mois",
       "role": "Chargée d'études marketing & communication (Projet BUT MMI — IUT Lannion)",
       "challenges": "Donner de la visibilité à une micro-entreprise peu connue dans un marché concurrentiel dominé par des réseaux comme Point S et Norauto, tout en sensibilisant un public peu informé sur les biocarburants et en construisant une identité de marque cohérente de zéro.",
       "solution": "Réalisation d'une étude de marché complète (90 répondants), analyse SWOT et PESTEL, création de 3 propositions d'identité visuelle, élaboration d'une stratégie multicanal (Instagram, LinkedIn, Facebook), conception des mockups du site web sur Figma avec système de prise de RDV intégré, et production de deux vidéos (interview road-trip + film institutionnel avec voix-off).",
@@ -141,10 +142,7 @@
         "Production de 2 vidéos promotionnelles (format road-trip + film institutionnel avec voix-off)",
         "Recommandations marketing ciblant les 30-50 ans propriétaires de SUV/4x4"
       ],
-      "images": [
-        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=800&fit=crop",
-        "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=1200&h=800&fit=crop"
-      ],
+      "images": [],
       "links": {
         "live": null,
         "github": null
