@@ -146,66 +146,6 @@
         "live": null,
         "github": null
       }
-    },
-    {
-      "id": "project-2",
-      "title": "Magazine Digital Interactif",
-      "slug": "magazine-digital",
-      "category": "Design Éditorial Web",
-      "thumbnail": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=800&h=600&fit=crop",
-      "description": "Conception et production d'un magazine digital immersif avec animations et contenu interactif",
-      "shortDescription": "Magazine digital avec expérience de lecture immersive et interactive",
-      "technologies": ["Adobe InDesign", "After Effects", "HTML/CSS", "Webflow"],
-      "date": "2024-03",
-      "client": "Culture Magazine",
-      "duration": "2 mois",
-      "role": "Designer Éditorial & Motion",
-      "challenges": "Créer une expérience de lecture engageante qui fonctionne sur tous supports tout en respectant l'identité éditoriale",
-      "solution": "Mise en place d'une grille éditoriale flexible avec micro-animations, parallaxe et typographie responsive",
-      "results": [
-        "Temps de lecture moyen augmenté de 240%",
-        "Taux d'engagement de 67% (vs 23% format PDF)",
-        "50 000+ lecteurs mensuels en 3 mois"
-      ],
-      "images": [
-        "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=1200&h=800&fit=crop",
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=800&fit=crop",
-        "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&h=800&fit=crop"
-      ],
-      "links": {
-        "live": "https://example.com/magazine",
-        "github": null
-      }
-    },
-    {
-      "id": "project-3",
-      "title": "Campagne Social Media 360°",
-      "slug": "social-media-campaign",
-      "category": "Stratégie de Contenu Digital",
-      "thumbnail": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=600&fit=crop",
-      "description": "Stratégie complète de contenu social media pour le lancement d'une collection capsule",
-      "shortDescription": "Campagne multi-plateformes avec création de contenu photo/vidéo",
-      "technologies": ["Premiere Pro", "Canva", "Lightroom", "Instagram", "TikTok"],
-      "date": "2023-11",
-      "client": "Urban Streetwear Brand",
-      "duration": "4 mois",
-      "role": "Content Creator & Stratège Social Media",
-      "challenges": "Générer du buzz et de l'engagement organique dans un marché saturé avec un budget limité",
-      "solution": "Création d'une série de contenus authentiques axés sur le storytelling, collaborations micro-influenceurs et formats viraux courts",
-      "results": [
-        "350 000+ impressions organiques",
-        "Taux d'engagement moyen de 8.2% (industrie: 1.9%)",
-        "Croissance de 45 000 abonnés en 3 mois"
-      ],
-      "images": [
-        "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200&h=800&fit=crop",
-        "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&h=800&fit=crop",
-        "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&h=800&fit=crop"
-      ],
-      "links": {
-        "live": "https://instagram.com/example",
-        "github": null
-      }
     }
   ]
 }
