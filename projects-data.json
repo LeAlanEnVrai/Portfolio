@@ -89,7 +89,6 @@
         "Intégration harmonieuse dans le paysage patrimonial"
       ],
       "images": [
-        "IMG_3795.jpeg",
         "IMG_3797.jpeg",
         "IMG_3800.jpeg"
       ],
@@ -103,7 +102,7 @@
       "title": "Road For Green — Stratégie Marketing & Communication",
       "slug": "road-for-green",
       "category": "Stratégie Marketing & Communication Digitale",
-      "thumbnail": null,
+      "thumbnail": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=800&h=600&fit=crop",
       "description": "Étude marketing complète et plan de communication pour Road For Green, micro-entreprise spécialisée dans la conversion de véhicules au bioéthanol (E85) et la rénovation écologique automobile. Le projet couvrait l'analyse de marché, l'audit SWOT/PESTEL, la création d'identité visuelle (3 propositions de chartes graphiques), la stratégie réseaux sociaux, la conception d'un site web (mockups Figma) et la production de deux vidéos promotionnelles.",
       "shortDescription": "Stratégie marketing 360° pour une micro-entreprise de conversion automobile écoresponsable : analyse de marché, identité visuelle, RS, site web et production vidéo.",
       "technologies": [
