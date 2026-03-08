@@ -1,0 +1,215 @@
+{
+  "projects": [
+    {
+      "id": "project-mairie-pleneuf",
+      "title": "Refonte du Livret d'Accueil des Agents",
+      "slug": "livret-accueil-mairie-pleneuf",
+      "category": "Design Éditorial & Communication Interne",
+      "thumbnail": "Capture_d_écran_2025-08-28_095842.png",
+      "description": "Conception intégrale d'un livret d'accueil moderne pour les nouveaux agents municipaux. Le projet incluait une phase de veille stratégique, la restructuration du contenu avec les RH et une mise en page print sous Adobe InDesign.",
+      "shortDescription": "Réalisation en autonomie d'un livret d'accueil de 20 pages : de la veille au support final.",
+      "technologies": [
+        {
+          "name": "Adobe InDesign",
+          "icon": "indesign"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "icon": "photoshop"
+        },
+        {
+          "name": "Adobe Illustrator",
+          "icon": "illustrator"
+        },
+        {
+          "name": "Méthodologie de Veille",
+          "icon": null
+        }
+      ],
+      "date": "2025-05",
+      "client": "Mairie de Pléneuf-Val-André",
+      "duration": "3 mois",
+      "role": "Chargée de communication (Stagiaire)",
+      "challenges": "Moderniser un support obsolète en totale autonomie tout en respectant les codes institutionnels et la charte graphique de la ville.",
+      "solution": "Réalisation d'un benchmark des collectivités territoriales pour adopter les meilleurs standards d'ergonomie éditoriale et création d'une maquette dynamique facilitant la lecture des informations RH.",
+      "results": [
+        "Production d'un support de communication interne professionnel et pérenne",
+        "Optimisation du processus d'intégration (onboarding) pour les nouveaux agents",
+        "Validation immédiate par la Direction Générale des Services (DGS)"
+      ],
+      "images": [
+        "Capture_d_écran_2025-08-28_095842.png",
+        "Capture_d_écran_2025-08-28_103007.png",
+        "Capture_d_écran_2025-08-28_104038.png",
+        "Capture_d_écran_2025-08-28_104106.png",
+        "Capture_d_écran_2025-08-28_104136.png"
+      ],
+      "links": {
+        "live": null,
+        "github": null
+      }
+    },
+    {
+      "id": "projet-roche-jagu",
+      "title": "Signalétique du Domaine de la Roche Jagu",
+      "slug": "signaletique-roche-jagu",
+      "category": "Design & Signalétique Environnementale",
+      "thumbnail": "IMG_3800.jpeg",
+      "description": "Conception d'un système de signalétique durable, lisible et inclusif destiné à accompagner les visiteurs tout au long de leur parcours au sein du Domaine de la Roche Jagu. Le projet repose sur trois familles de panneaux (directionnels, informatifs et indicatifs) conçus à partir de bois local revalorisé et protégés par des procédés naturels (bois brûlé et pyrogravure).",
+      "shortDescription": "Système de signalétique éco-responsable en bois brûlé et pyrogravure pour un domaine naturel",
+      "technologies": [
+        {
+          "name": "Adobe Illustrator",
+          "icon": "illustrator"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "icon": "photoshop"
+        },
+        {
+          "name": "Adobe InDesign",
+          "icon": "indesign"
+        },
+        {
+          "name": "Conception 3D",
+          "icon": null
+        }
+      ],
+      "date": "2025-01",
+      "client": "Domaine de la Roche Jagu",
+      "duration": "6 mois",
+      "role": "Designer Signalétique (Projet d'étude BUT3 MMI)",
+      "challenges": "Créer une signalétique qui facilite l'orientation tout en s'intégrant harmonieusement dans un site patrimonial et naturel, sans abattage d'arbres et avec des matériaux 100% durables.",
+      "solution": "Utilisation de bois de tempête (chablis) valorisé avec la technique japonaise du Shou Sugi Ban (bois brûlé) pour la protection naturelle, pyrogravure pour les inscriptions, et création d'emblèmes animaliers (Chevreuil, Renard, Sanglier) pour indiquer les niveaux de difficulté des parcours.",
+      "results": [
+        "Système zéro abattage : 100% bois de tempête revalorisé",
+        "Protection naturelle sans produits chimiques (Shou Sugi Ban)",
+        "Accessibilité universelle avec QR codes multilingues et audio",
+        "3 familles de panneaux adaptées aux besoins des visiteurs",
+        "Intégration harmonieuse dans le paysage patrimonial"
+      ],
+      "images": [
+        "IMG_3795.jpeg",
+        "IMG_3797.jpeg",
+        "IMG_3800.jpeg"
+      ],
+      "links": {
+        "live": "https://lealanenvrai.github.io/palmeraie/",
+        "github": null
+      }
+    },
+    {
+      "id": "project-road-for-green",
+      "title": "Road For Green — Stratégie Marketing & Communication",
+      "slug": "road-for-green",
+      "category": "Stratégie Marketing & Communication Digitale",
+      "thumbnail": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop",
+      "description": "Étude marketing complète et plan de communication pour Road For Green, micro-entreprise spécialisée dans la conversion de véhicules au bioéthanol (E85) et la rénovation écologique automobile. Le projet couvrait l'analyse de marché, l'audit SWOT/PESTEL, la création d'identité visuelle (3 propositions de chartes graphiques), la stratégie réseaux sociaux, la conception d'un site web (mockups Figma) et la production de deux vidéos promotionnelles.",
+      "shortDescription": "Stratégie marketing 360° pour une micro-entreprise de conversion automobile écoresponsable : analyse de marché, identité visuelle, RS, site web et production vidéo.",
+      "technologies": [
+        {
+          "name": "Adobe Illustrator",
+          "icon": "illustrator"
+        },
+        {
+          "name": "Adobe InDesign",
+          "icon": "indesign"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "icon": "photoshop"
+        },
+        {
+          "name": "Figma",
+          "icon": null
+        },
+        {
+          "name": "Stratégie RS",
+          "icon": null
+        }
+      ],
+      "date": "2024-10",
+      "client": "Road For Green (Ian Scherrer)",
+      "duration": "7 mois",
+      "role": "Chargée d'études marketing & communication (Projet BUT MMI — IUT Lannion)",
+      "challenges": "Donner de la visibilité à une micro-entreprise peu connue dans un marché concurrentiel dominé par des réseaux comme Point S et Norauto, tout en sensibilisant un public peu informé sur les biocarburants et en construisant une identité de marque cohérente de zéro.",
+      "solution": "Réalisation d'une étude de marché complète (90 répondants), analyse SWOT et PESTEL, création de 3 propositions d'identité visuelle, élaboration d'une stratégie multicanal (Instagram, LinkedIn, Facebook), conception des mockups du site web sur Figma avec système de prise de RDV intégré, et production de deux vidéos (interview road-trip + film institutionnel avec voix-off).",
+      "results": [
+        "Livraison d'une charte graphique complète avec logo, typographie et palette de couleurs",
+        "Plan éditorial réseaux sociaux détaillé (3 plateformes, fréquences et horaires optimaux)",
+        "Grille tarifaire structurée et Pack Vente Express en 3 niveaux (129€ / 299€ / 499€)",
+        "Maquettes Figma d'un site web 6 pages avec réservation en ligne via Google Calendar",
+        "Production de 2 vidéos promotionnelles (format road-trip + film institutionnel avec voix-off)",
+        "Recommandations marketing ciblant les 30-50 ans propriétaires de SUV/4x4"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=1200&h=800&fit=crop"
+      ],
+      "links": {
+        "live": null,
+        "github": null
+      }
+    },
+    {
+      "id": "project-2",
+      "title": "Magazine Digital Interactif",
+      "slug": "magazine-digital",
+      "category": "Design Éditorial Web",
+      "thumbnail": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=800&h=600&fit=crop",
+      "description": "Conception et production d'un magazine digital immersif avec animations et contenu interactif",
+      "shortDescription": "Magazine digital avec expérience de lecture immersive et interactive",
+      "technologies": ["Adobe InDesign", "After Effects", "HTML/CSS", "Webflow"],
+      "date": "2024-03",
+      "client": "Culture Magazine",
+      "duration": "2 mois",
+      "role": "Designer Éditorial & Motion",
+      "challenges": "Créer une expérience de lecture engageante qui fonctionne sur tous supports tout en respectant l'identité éditoriale",
+      "solution": "Mise en place d'une grille éditoriale flexible avec micro-animations, parallaxe et typographie responsive",
+      "results": [
+        "Temps de lecture moyen augmenté de 240%",
+        "Taux d'engagement de 67% (vs 23% format PDF)",
+        "50 000+ lecteurs mensuels en 3 mois"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=1200&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&h=800&fit=crop"
+      ],
+      "links": {
+        "live": "https://example.com/magazine",
+        "github": null
+      }
+    },
+    {
+      "id": "project-3",
+      "title": "Campagne Social Media 360°",
+      "slug": "social-media-campaign",
+      "category": "Stratégie de Contenu Digital",
+      "thumbnail": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=600&fit=crop",
+      "description": "Stratégie complète de contenu social media pour le lancement d'une collection capsule",
+      "shortDescription": "Campagne multi-plateformes avec création de contenu photo/vidéo",
+      "technologies": ["Premiere Pro", "Canva", "Lightroom", "Instagram", "TikTok"],
+      "date": "2023-11",
+      "client": "Urban Streetwear Brand",
+      "duration": "4 mois",
+      "role": "Content Creator & Stratège Social Media",
+      "challenges": "Générer du buzz et de l'engagement organique dans un marché saturé avec un budget limité",
+      "solution": "Création d'une série de contenus authentiques axés sur le storytelling, collaborations micro-influenceurs et formats viraux courts",
+      "results": [
+        "350 000+ impressions organiques",
+        "Taux d'engagement moyen de 8.2% (industrie: 1.9%)",
+        "Croissance de 45 000 abonnés en 3 mois"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&h=800&fit=crop"
+      ],
+      "links": {
+        "live": "https://instagram.com/example",
+        "github": null
+      }
+    }
+  ]
+}
